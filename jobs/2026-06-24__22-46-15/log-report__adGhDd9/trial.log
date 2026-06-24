@@ -1,0 +1,2 @@
+Skipping image OS validation for hb__dynamo-log-report: docker inspect returned 1
+Trial log-report__adGhDd9 failed: No reward file found at jobs\2026-06-24__22-46-15\log-report__adGhDd9\verifier\reward.txt or jobs\2026-06-24__22-46-15\log-report__adGhDd9\verifier\reward.json
